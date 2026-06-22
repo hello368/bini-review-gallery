@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="1898" viewBox="0 0 1220 1898">
+<rect width="100%" height="100%" fill="#111318"/>
+<style>text{font-family:Inter,Arial,sans-serif}.file{font-size:14px;fill:#f4f4f5}.meta{font-size:12px;fill:#a1a1aa}.badge{font-size:11px;font-weight:700}</style>
+<text x="24" y="34" fill="#f4f4f5" font-size="22" font-weight="700">Bini Body LoRA Contact Sheet 1</text>
+<rect x="20" y="66" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_001.png" x="34" y="70" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="24" y="390">bini_body_001.png</text>
+<rect x="24" y="398" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="34" y="411" fill="#ffffff">unreviewed</text>
+<rect x="258" y="66" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_002.png" x="272" y="70" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="262" y="390">bini_body_002.png</text>
+<rect x="262" y="398" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="272" y="411" fill="#ffffff">unreviewed</text>
+<rect x="496" y="66" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_003.png" x="510" y="70" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="500" y="390">bini_body_003.png</text>
+<rect x="500" y="398" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="510" y="411" fill="#ffffff">unreviewed</text>
+<rect x="734" y="66" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_004.png" x="748" y="70" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="738" y="390">bini_body_004.png</text>
+<rect x="738" y="398" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="748" y="411" fill="#ffffff">unreviewed</text>
+<rect x="972" y="66" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_005.png" x="986" y="70" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="976" y="390">bini_body_005.png</text>
+<rect x="976" y="398" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="986" y="411" fill="#ffffff">unreviewed</text>
+<rect x="20" y="428" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_006.png" x="34" y="432" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="24" y="752">bini_body_006.png</text>
+<rect x="24" y="760" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="34" y="773" fill="#ffffff">unreviewed</text>
+<rect x="258" y="428" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_007.png" x="272" y="432" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="262" y="752">bini_body_007.png</text>
+<rect x="262" y="760" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="272" y="773" fill="#ffffff">unreviewed</text>
+<rect x="496" y="428" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_008.png" x="510" y="432" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="500" y="752">bini_body_008.png</text>
+<rect x="500" y="760" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="510" y="773" fill="#ffffff">unreviewed</text>
+<rect x="734" y="428" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_009.png" x="748" y="432" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="738" y="752">bini_body_009.png</text>
+<rect x="738" y="760" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="748" y="773" fill="#ffffff">unreviewed</text>
+<rect x="972" y="428" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_010.png" x="986" y="432" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="976" y="752">bini_body_010.png</text>
+<rect x="976" y="760" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="986" y="773" fill="#ffffff">unreviewed</text>
+<rect x="20" y="790" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_011.png" x="34" y="794" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="24" y="1114">bini_body_011.png</text>
+<rect x="24" y="1122" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="34" y="1135" fill="#ffffff">unreviewed</text>
+<rect x="258" y="790" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_012.png" x="272" y="794" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="262" y="1114">bini_body_012.png</text>
+<rect x="262" y="1122" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="272" y="1135" fill="#ffffff">unreviewed</text>
+<rect x="496" y="790" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_013.png" x="510" y="794" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="500" y="1114">bini_body_013.png</text>
+<rect x="500" y="1122" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="510" y="1135" fill="#ffffff">unreviewed</text>
+<rect x="734" y="790" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_014.png" x="748" y="794" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="738" y="1114">bini_body_014.png</text>
+<rect x="738" y="1122" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="748" y="1135" fill="#ffffff">unreviewed</text>
+<rect x="972" y="790" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_015.png" x="986" y="794" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="976" y="1114">bini_body_015.png</text>
+<rect x="976" y="1122" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="986" y="1135" fill="#ffffff">unreviewed</text>
+<rect x="20" y="1152" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_016.png" x="34" y="1156" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="24" y="1476">bini_body_016.png</text>
+<rect x="24" y="1484" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="34" y="1497" fill="#ffffff">unreviewed</text>
+<rect x="258" y="1152" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_017.png" x="272" y="1156" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="262" y="1476">bini_body_017.png</text>
+<rect x="262" y="1484" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="272" y="1497" fill="#ffffff">unreviewed</text>
+<rect x="496" y="1152" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_018.png" x="510" y="1156" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="500" y="1476">bini_body_018.png</text>
+<rect x="500" y="1484" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="510" y="1497" fill="#ffffff">unreviewed</text>
+<rect x="734" y="1152" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_019.png" x="748" y="1156" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="738" y="1476">bini_body_019.png</text>
+<rect x="738" y="1484" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="748" y="1497" fill="#ffffff">unreviewed</text>
+<rect x="972" y="1152" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_020.png" x="986" y="1156" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="976" y="1476">bini_body_020.png</text>
+<rect x="976" y="1484" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="986" y="1497" fill="#ffffff">unreviewed</text>
+<rect x="20" y="1514" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_021.png" x="34" y="1518" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="24" y="1838">bini_body_021.png</text>
+<rect x="24" y="1846" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="34" y="1859" fill="#ffffff">unreviewed</text>
+<rect x="258" y="1514" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_022.png" x="272" y="1518" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="262" y="1838">bini_body_022.png</text>
+<rect x="262" y="1846" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="272" y="1859" fill="#ffffff">unreviewed</text>
+<rect x="496" y="1514" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_023.png" x="510" y="1518" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="500" y="1838">bini_body_023.png</text>
+<rect x="500" y="1846" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="510" y="1859" fill="#ffffff">unreviewed</text>
+<rect x="734" y="1514" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_024.png" x="748" y="1518" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="738" y="1838">bini_body_024.png</text>
+<rect x="738" y="1846" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="748" y="1859" fill="#ffffff">unreviewed</text>
+<rect x="972" y="1514" width="228" height="352" rx="8" fill="#1b1f2a"/>
+<image href="../../generated/bini_body_lora/bini_body_025.png" x="986" y="1518" width="200" height="300" preserveAspectRatio="xMidYMid meet"/>
+<text class="file" x="976" y="1838">bini_body_025.png</text>
+<rect x="976" y="1846" width="84" height="18" rx="9" fill="#71717a"/>
+<text class="badge" x="986" y="1859" fill="#ffffff">unreviewed</text>
+</svg>
